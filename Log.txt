@@ -1,0 +1,5 @@
+29/11/2025 10:42:24 p. m. → Login exitoso: admin
+29/11/2025 10:48:42 p. m. → Registro persona → 1040734186 | juan
+29/11/2025 10:49:39 p. m. → Intento fallido: admin
+29/11/2025 10:51:48 p. m. → Intento fallido: zuleta
+29/11/2025 10:52:00 p. m. → Login exitoso: admin

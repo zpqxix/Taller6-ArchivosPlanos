@@ -1,0 +1,14 @@
+C:\Users\Zuleta\Taller6_ArchivosPlanos\bin\Debug\net8.0\Taller6_ArchivosPlanos.exe
+C:\Users\Zuleta\Taller6_ArchivosPlanos\bin\Debug\net8.0\Taller6_ArchivosPlanos.deps.json
+C:\Users\Zuleta\Taller6_ArchivosPlanos\bin\Debug\net8.0\Taller6_ArchivosPlanos.runtimeconfig.json
+C:\Users\Zuleta\Taller6_ArchivosPlanos\bin\Debug\net8.0\Taller6_ArchivosPlanos.dll
+C:\Users\Zuleta\Taller6_ArchivosPlanos\bin\Debug\net8.0\Taller6_ArchivosPlanos.pdb
+C:\Users\Zuleta\Taller6_ArchivosPlanos\obj\Debug\net8.0\Taller6_ArchivosPlanos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Zuleta\Taller6_ArchivosPlanos\obj\Debug\net8.0\Taller6_ArchivosPlanos.AssemblyInfoInputs.cache
+C:\Users\Zuleta\Taller6_ArchivosPlanos\obj\Debug\net8.0\Taller6_ArchivosPlanos.AssemblyInfo.cs
+C:\Users\Zuleta\Taller6_ArchivosPlanos\obj\Debug\net8.0\Taller6_ArchivosPlanos.csproj.CoreCompileInputs.cache
+C:\Users\Zuleta\Taller6_ArchivosPlanos\obj\Debug\net8.0\Taller6_ArchivosPlanos.dll
+C:\Users\Zuleta\Taller6_ArchivosPlanos\obj\Debug\net8.0\refint\Taller6_ArchivosPlanos.dll
+C:\Users\Zuleta\Taller6_ArchivosPlanos\obj\Debug\net8.0\Taller6_ArchivosPlanos.pdb
+C:\Users\Zuleta\Taller6_ArchivosPlanos\obj\Debug\net8.0\Taller6_ArchivosPlanos.genruntimeconfig.cache
+C:\Users\Zuleta\Taller6_ArchivosPlanos\obj\Debug\net8.0\ref\Taller6_ArchivosPlanos.dll
